@@ -93,10 +93,9 @@ LinkedIn: https://www.linkedin.com/in/natasya-hutapea-29377b306/
 ## Application Preview
 
 Live Demo:
-https://tasyahutapea.github.io/tiny-habit-tracker/
+[https://tasyahutapea.github.io/tiny-habit-tracker/](https://tiny-habit-tracker.vercel.app/)
 
 ### Dashboard
 
 The dashboard displays habit statistics, streak information, consistency metrics, and a 30-day activity heatmap for each habit.
 <img width="1187" height="880" alt="Screenshot 2026-06-02 161233" src="https://github.com/user-attachments/assets/402e320c-f7c7-4e71-9580-8f7ebc45a1e0" />
-![Tiny Habit Tracker Dashboard](./screenshots/dashboard.png)
